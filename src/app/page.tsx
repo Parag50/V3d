@@ -1,18 +1,10 @@
 
+
+
 "use client";
 import { useState } from "react";
 import HelmetScene from "./components/HelmetScene";
 import Sidebar from "./components/Sidebar";
-import * as THREE from "three";
-
-interface Sticker {
-  id: string;
-  name: string;
-  texture: THREE.Texture;
-  position: THREE.Vector3;
-  rotation: THREE.Euler;
-  scale: THREE.Vector3;
-}
 
 export default function Home() {
   const [positionX, setPositionX] = useState(0);
@@ -21,7 +13,10 @@ export default function Home() {
   const [rotation, setRotation] = useState(0);
   const [scale, setScale] = useState(0.5);
   const [selectedSticker, setSelectedSticker] = useState<string | null>(null);
-  const [appliedStickers, setAppliedStickers] = useState<Sticker[]>([]);
+
+
+
+  const [appliedStickers, setAppliedStickers] = useState<any[]>([]);
 
   const [stickerLibrary] = useState([
     { id: '1', name: 'Login', path: '/Stickers/Login.png' },
